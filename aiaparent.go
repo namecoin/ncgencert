@@ -171,7 +171,7 @@ func getAIAParent() (x509.Certificate, any) {
 		Subject: pkix.Name{
 			//Organization: []string{"Acme Co"},
 			CommonName:   *host + " Domain AIA Parent CA",
-			SerialNumber: "Namecoin TLS Certificate",
+			SerialNumber: "Namecoin X.509 Certificate",
 		},
 		NotBefore: notBefore,
 		NotAfter:  notAfter,
