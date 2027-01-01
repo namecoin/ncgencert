@@ -148,7 +148,7 @@ func main() {
 		SerialNumber: serialNumber,
 		Subject: pkix.Name{
 			//Organization: []string{"Acme Co"},
-			SerialNumber: "Namecoin TLS Certificate",
+			SerialNumber: "Namecoin X.509 Certificate",
 		},
 		//NotBefore: notBefore,
 		NotBefore: notBeforeFloored,
